@@ -1,1 +1,1 @@
-# oWork
+# Open Study
